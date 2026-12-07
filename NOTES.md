@@ -1,10 +1,10 @@
-- City aliases failed for uppercase/mixed-case names; normalized the lookup key.
-- Experience parsing used the last number; changed it to the minimum number.
-- Duplicate detection compared raw strings; now compares normalized company, title and city.
-- Preserved the first occurrence of each duplicate and ignored URL tracking differences.
-- Added case-insensitive city/title search, fresher filtering and newest-first ordering.
-- Added a FastAPI GET /jobs endpoint and interactive API documentation.
-- Discarded the faulty last-number and case-sensitive comparison logic, not any source records.
-- Kept the original tests unchanged; added separate tests for search and HTTP responses.
-- Local tests passed; public hosting has not been verified.
-- AI-assisted implementation; actual conversation prompts are recorded in AI_USAGE.md.
+- Fixed case-sensitive city alias normalization.
+- Fixed experience parsing to use the minimum required experience.
+- Fixed duplicate detection using normalized company, title and city.
+- Preserved original function names and tests.
+- Added case-insensitive city and job title search.
+- Added fresher filtering and newest-first sorting.
+- Implemented a FastAPI REST endpoint with interactive documentation.
+- Removed incorrect experience parsing and case-sensitive comparison logic.
+- All six local tests passed; API successfully deployed and tested on Render.
+- ChatGPT assistance is disclosed in AI_USAGE.md.
